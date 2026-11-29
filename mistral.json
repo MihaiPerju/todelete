@@ -17,7 +17,7 @@
       "runtime": "python",
       "build": {
         "context": "backend",
-        "dockerfile": "backend/Dockerfile"
+        "dockerfile": "Dockerfile"
       }
     },
     {
@@ -34,7 +34,7 @@
       "runtime": "node",
       "build": {
         "context": "frontend",
-        "dockerfile": "frontend/Dockerfile"
+        "dockerfile": "Dockerfile"
       }
     },
     {
