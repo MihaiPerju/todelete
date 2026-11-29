@@ -4,8 +4,7 @@
   "name": "todelete-aeon",
   "deployment": {
     "organizationId": "2651b146-2354-4cde-915a-e0bf3e6a2fad",
-    "workspaceId": "06f9c364-4669-446f-883a-cb8651143015",
-    "appId": "01a2289e-4d14-7058-9c4f-c71f1b08f95c"
+    "workspaceId": "06f9c364-4669-446f-883a-cb8651143015"
   },
   "modules": [
     {
