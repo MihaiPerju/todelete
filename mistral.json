@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "kind": "app",
+  "name": "todelete-aeon",
+  "modules": [
+    {
+      "type": "app",
+      "name": "api",
+      "path": "backend",
+      "routes": [
+        {
+          "path": "/api"
+        }
+      ],
+      "port": 8080,
+      "serve": "server",
+      "runtime": "python",
+      "build": {
+        "context": "backend",
+        "dockerfile": "backend/Dockerfile"
+      }
+    },
+    {
+      "type": "app",
+      "name": "web",
+      "path": "frontend",
+      "routes": [
+        {
+          "path": "/"
+        }
+      ],
+      "port": 80,
+      "serve": "server",
+      "runtime": "node",
+      "build": {
+        "context": "frontend",
+        "dockerfile": "frontend/Dockerfile"
+      }
+    },
+    {
+      "type": "managed",
+      "name": "postgres",
+      "engine": "postgres"
+    }
+  ]
+}
