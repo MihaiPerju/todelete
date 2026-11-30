@@ -2,11 +2,6 @@
   "schemaVersion": 2,
   "kind": "app",
   "name": "todelete-aeon",
-  "deployment": {
-    "organizationId": "2651b146-2354-4cde-915a-e0bf3e6a2fad",
-    "workspaceId": "06f9c364-4669-446f-883a-cb8651143015",
-    "appId": "01a228a7-9474-758e-b2f3-d52be421ec4d"
-  },
   "modules": [
     {
       "type": "app",
