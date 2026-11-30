@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "app",
+      "name": "extra",
+      "path": "extra",
+      "routes": [
+        {
+          "path": "/extra"
+        }
+      ],
+      "port": 9000,
+      "serve": "server",
+      "runtime": "python",
+      "build": {
+        "context": "extra",
+        "dockerfile": "Dockerfile"
+      }
+    },
+    {
       "type": "managed",
       "name": "postgres",
       "engine": "postgres"
